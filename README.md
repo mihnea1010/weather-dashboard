@@ -7,7 +7,7 @@ Aplicație web meteo care afișează vremea curentă și prognoza pentru orice o
 ## Structura proiectului
 
 ```
-weather_weather/
+weather-dashboard/
 ├── weather_api.py     
 ├── charts.py           
 ├── app.py              
@@ -21,8 +21,8 @@ weather_weather/
 ### 1. Clonează repository-ul
 
 ```bash
-git clone https://github.com/mihnea1010/weather_weather-.git
-cd weather_weather-
+git clone https://github.com/mihnea1010/weather-dashboard.git
+cd weather-dashboard
 ```
 
 ### 2. (Opțional) Creează un mediu virtual
